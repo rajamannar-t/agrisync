@@ -1,0 +1,6 @@
+{
+  "name": "AgriSync",
+  "description": "Location-based agricultural machinery rental platform for small and marginal farmers in Andhra Pradesh (Java 21 + Spring Boot + MySQL + React JSX exportable project).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

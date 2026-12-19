@@ -1,0 +1,26 @@
+# Java / Maven
+agrisync-backend/target/
+*.class
+*.jar
+*.war
+*.log
+
+# Node / Vite
+agrisync-frontend/node_modules/
+agrisync-frontend/dist/
+agrisync-frontend/.vite/
+npm-debug.log*
+
+# Environment & Secrets
+.env
+*.env.local
+agrisync-backend/.env
+agrisync-frontend/.env
+agrisync-backend/uploads/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
